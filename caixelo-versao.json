@@ -1,8 +1,8 @@
 {
   "ok": true,
   "sistema": "Caixelo PDV",
-  "versao": "6.146",
-  "url_download": "https://github.com/Ronaldo534/rs-pdv-updates/releases/download/v6.146/Instalar_RS_PDV_V6_146.exe",
-  "sha256": "d4f5f1d96b76301af621142e2bdf06f6d34fc36344c7e234c7077de782c87454",
+  "versao": "6.150",
+  "url_download": "https://github.com/Ronaldo534/rs-pdv-updates/releases/download/v6.150/Instalar_RS_PDV_V6_150.exe",
+  "sha256": "feb6cbe894c2ef8056e5617605b89114e22da664b9bf68ae91a636bb1eb5a2cf",
   "novidades": "Nova atualização disponível"
 }
