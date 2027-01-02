@@ -1,8 +1,9 @@
+
 {
   "ok": true,
   "sistema": "Caixelo PDV",
-  "versao": "6.181",
-  "url_download": "https://github.com/Ronaldo534/rs-pdv-updates/releases/download/v6.181/Instalar_RS_PDV_V6_181.exe",
-  "sha256": "d31f95ef1a777ff48eecc1b9678fec21276f646ade607c0bdec805ebf66f4883",
-  "novidades": "Nova tela de comprovantes PIX, fechamento automatico apos envio pelo WhatsApp, assistente de rede, localizacao automatica do servidor, configuracao permanente das impressoras e novos filtros de relatorios."
+  "versao": "6.183",
+  "url_download": "https://github.com/Ronaldo534/rs-pdv-updates/releases/download/v6.183/Instalar_RS_PDV_V6_183.exe",
+  "sha256": "ebad678a5091d32ef922777d7049c3b9a90d60f3c2db11b36283f9ef45e29262",
+  "novidades": "Nova Central de Diagnostico do Computador, verificacao de hardware, memoria RAM, SSD, rede, WebView2, impressoras, banco de dados, backups e integracao com chamados de suporte."
 }
