@@ -1,8 +1,8 @@
 {
   "ok": true,
   "sistema": "Caixelo PDV",
-  "versao": "6.177",
-  "url_download": "https://github.com/Ronaldo534/rs-pdv-updates/releases/download/v6.177/Instalar_RS_PDV_V6_177.exe",
-  "sha256": "9bae5d7267bc91c021a4054fd1c299aa31d88731b83432efa5ffb583315942f1",
-  "novidades": "Integracao Mobile com Tailscale, acesso HTTPS, copia offline e melhorias na impressao do QR Code."
+  "versao": "6.181",
+  "url_download": "https://github.com/Ronaldo534/rs-pdv-updates/releases/download/v6.181/Instalar_RS_PDV_V6_181.exe",
+  "sha256": "d31f95ef1a777ff48eecc1b9678fec21276f646ade607c0bdec805ebf66f4883",
+  "novidades": "Nova tela de comprovantes PIX, fechamento automatico apos envio pelo WhatsApp, assistente de rede, localizacao automatica do servidor, configuracao permanente das impressoras e novos filtros de relatorios."
 }
